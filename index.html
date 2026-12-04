@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GRO Prevención Laboral · Lic. Jazmín Guerrero</title>
-  <meta name="description" content="GRO Prevención Laboral — Protección y Estrategia Empresarial. Asesoría y representación en derecho laboral para empresas y trabajadores en Guadalajara, Aguascalientes, Colima, Nayarit y Guanajuato. Asesoría en línea en toda la República.">
+  <title>Estratégika Laboral · Lic. Jazmín Guerrero</title>
+  <meta name="description" content="Estratégika Laboral — Consultoría en derecho laboral empresarial. Prevención de riesgos, cumplimiento normativo y solución estratégica de conflictos laborales. Área laboral externa para empresas. Zapopan, Jalisco.">
   <meta name="theme-color" content="#16120F">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
-  <meta property="og:title" content="GRO Prevención Laboral · Lic. Jazmín Guerrero">
-  <meta property="og:description" content="Protección jurídica y estrategia empresarial. Asesoría y representación en derecho laboral para empresas y trabajadores.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2316120F'/%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%23C6A97A' stroke-width='1.5'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='20' letter-spacing='1' text-anchor='middle' fill='%23E2CFAA'%3EGRO%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Estratégika Laboral · Lic. Jazmín Guerrero">
+  <meta property="og:description" content="Estrategia · Prevención · Soluciones. Consultoría y representación en derecho laboral para empresas y trabajadores.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%2316120F'/%3E%3Cg fill='%23D9C08A'%3E%3Cpath d='M27 22H73L75 36H72Q68 28 58 28H44V72H60Q71 72 74 62H77L74 78H27V75H31V25H27Z'/%3E%3Crect x='55.5' y='38' width='3' height='28'/%3E%3C/g%3E%3Cpath d='M44 47Q57 43 70 47M51 66H63' stroke='%23D9C08A' stroke-width='2.6' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <meta name="robots" content="noindex, nofollow">
   <style>
 /* =========================================================
-   GRO Prevención Laboral — Estilos v2.1
+   Estratégika Laboral — Estilos v3
    Espresso · Champagne · Borgoña · Marfil — formas suaves
    ========================================================= */
 
@@ -229,9 +229,10 @@ em { font-style: italic; }
 .loader__door--bottom { bottom: 0; }
 .loader__center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
 .loader__rule { width: min(200px, 46vw); height: 1px; background: var(--gold-grad); transform: scaleX(0); }
+.loader__logo { width: clamp(78px, 11vw, 112px); height: clamp(78px, 11vw, 112px); margin-bottom: 4px; filter: drop-shadow(0 10px 24px rgba(198, 169, 122, .18)); }
 .loader__mark {
-  font: 400 clamp(2.8rem, 6.4vw, 4.6rem)/1 var(--serif);
-  letter-spacing: .32em; padding-left: .32em;
+  font: 500 clamp(1.7rem, 4.6vw, 3.3rem)/1 var(--serif); text-transform: uppercase;
+  letter-spacing: .2em; padding-left: .2em;
   background: var(--gold-grad); background-size: 260% 100%; background-position: 100% 0;
   -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
 }
@@ -316,17 +317,20 @@ em { font-style: italic; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand__mark {
   display: grid; place-items: center;
-  height: 40px; padding: 0 14px 0 calc(14px + .2em);
-  border-radius: 999px;
-  border: 1px solid rgba(198, 169, 122, .6);
-  font: 500 15px/1 var(--serif); letter-spacing: .2em;
-  color: var(--gold);
-  transition: background-color .6s var(--ease-out), color .6s, border-color .6s;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(198, 169, 122, .5);
+  background: radial-gradient(circle at 50% 35%, rgba(198, 169, 122, .12), transparent 70%);
+  transition: background-color .6s var(--ease-out), border-color .6s, transform .8s var(--ease-out);
 }
-.nav.is-light .brand__mark { color: var(--gold-deep); border-color: rgba(151, 119, 81, .5); }
-.brand:hover .brand__mark { background: var(--gold); color: var(--noir); border-color: var(--gold); }
-.brand__txt { display: flex; flex-direction: column; font: 500 16px/1.1 var(--serif); letter-spacing: .02em; }
-.brand__txt small { font: 400 8.5px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; opacity: .6; margin-top: 5px; }
+.brand__mark svg { width: 30px; height: 30px; }
+.nav.is-light .brand__mark { border-color: rgba(151, 119, 81, .5); background-color: var(--noir); }
+.brand:hover .brand__mark { border-color: var(--gold); transform: rotate(-6deg); }
+.brand__txt { display: flex; flex-direction: column; font: 500 16px/1.1 var(--serif); letter-spacing: .06em; text-transform: uppercase; }
+.brand__txt b { font-weight: 500; color: var(--gold); letter-spacing: .32em; }
+.nav.is-light .brand__txt b { color: var(--gold-deep); }
+.brand__txt small { font: 400 8.5px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; margin-top: 6px; }
+.brand__sub { opacity: .6; }
 .nav__links { display: flex; gap: 6px; font: 500 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
 .nav__links a { padding: 10px 14px; border-radius: 999px; transition: background-color .4s, color .4s; }
 .nav__links a::after { display: none; }
@@ -602,6 +606,7 @@ em { font-style: italic; }
 }
 .svc li::before { content: ''; position: absolute; left: 0; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; border: 1px solid var(--gold); transition: background-color .4s; }
 .svc li:hover { color: var(--on-dark); padding-left: 28px; }
+.svc li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .svc li:hover::before { background: var(--gold); }
 
 .retainer {
@@ -616,7 +621,55 @@ em { font-style: italic; }
 .retainer::before { content: ''; position: absolute; inset: 0; background-image: var(--noise); opacity: .08; pointer-events: none; }
 .retainer h3 { margin-top: 12px; font: 400 clamp(1.7rem, 2.6vw, 2.3rem)/1.1 var(--serif); }
 .retainer h3 em { color: var(--gold-light); }
-.retainer p:not(.label) { margin: 14px 0 28px; color: var(--on-dark-soft); max-width: 58ch; }
+.retainer p:not(.label) { margin: 14px 0 0; color: var(--on-dark-soft); max-width: 62ch; }
+.retainer__modes { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; }
+.retainer__modes li {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 16px; border-radius: 999px;
+  background: rgba(243, 236, 225, .05); border: 1px solid rgba(198, 169, 122, .28);
+  font: italic 400 1.08rem/1.2 var(--serif); color: var(--on-dark);
+}
+.retainer__modes li::before { content: '✓'; font: 500 11px/1 var(--sans); color: var(--gold); }
+.retainer p.retainer__note { margin: 20px 0 28px; font-size: 13.5px; color: var(--on-dark-soft); }
+
+/* ---------- Beneficios ---------- */
+.benefits {
+  padding: clamp(100px, 12vw, 170px) var(--gutter) calc(var(--sheet) + clamp(100px, 12vw, 170px));
+  background:
+    radial-gradient(45% 40% at 100% 0%, rgba(116, 27, 42, .07), transparent 70%),
+    radial-gradient(40% 40% at 0% 100%, rgba(198, 169, 122, .14), transparent 70%),
+    var(--ivory);
+}
+.benefits__head { max-width: 860px; }
+.benefits__intro { margin-top: 22px; max-width: 58ch; color: var(--ink-soft); }
+.benefits__list { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: clamp(48px, 6vw, 80px); }
+.benefits__list li {
+  grid-column: span 2;
+  position: relative; overflow: hidden;
+  padding: clamp(26px, 3vw, 38px);
+  border-radius: var(--r-lg);
+  background: rgba(255, 255, 255, .55); border: 1px solid var(--hair-light);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  transition: background-color .6s, border-color .6s, transform .8s var(--ease-out), box-shadow .8s var(--ease-out);
+}
+.benefits__list li:nth-child(n+4) { grid-column: span 3; }
+.benefits__list li:hover { background: #fff; border-color: rgba(116, 27, 42, .22); transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(42, 35, 30, .45); }
+.benefits__list li::after { /* filete tinto que crece al pasar */
+  content: ''; position: absolute; left: clamp(26px, 3vw, 38px); right: clamp(26px, 3vw, 38px); bottom: 0; height: 2px;
+  background: linear-gradient(90deg, var(--wine-strong), var(--gold)); transform: scaleX(0); transform-origin: left;
+  transition: transform .9s var(--ease-out);
+}
+.benefits__list li:hover::after { transform: scaleX(1); }
+.benefit__n { font: italic 400 2.4rem/1 var(--serif); color: var(--gold-deep); opacity: .8; }
+.benefits__list h3 { margin-top: 18px; font: 500 clamp(1.35rem, 1.8vw, 1.6rem)/1.15 var(--serif); color: var(--wine-strong); }
+.benefits__list p { margin-top: 8px; color: var(--ink-soft); font-size: 14.5px; line-height: 1.6; }
+.benefits__motto {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px clamp(16px, 3vw, 40px);
+  margin-top: clamp(56px, 7vw, 96px);
+  font: 400 clamp(1.8rem, 4vw, 3.4rem)/1.1 var(--serif); color: var(--ink); text-align: center;
+}
+.benefits__motto em { color: var(--wine-strong); }
+.benefits__motto i { font-style: normal; font-size: .22em; color: var(--gold-deep); }
 
 /* ---------- Trabajadores ---------- */
 .workers {
@@ -657,6 +710,7 @@ em { font-style: italic; }
   display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(40px, 7vw, 120px);
   padding: clamp(100px, 12vw, 170px) var(--gutter) calc(var(--sheet) + clamp(100px, 12vw, 170px));
 }
+.sectors__intro { margin-top: 22px; max-width: 40ch; color: var(--ink-soft); }
 .sectors__list { display: grid; gap: 12px; }
 .sector {
   position: relative; overflow: hidden;
@@ -892,8 +946,8 @@ em { font-style: italic; }
 .footer__giant {
   margin-top: clamp(50px, 7vw, 90px);
   text-align: center; overflow: hidden;
-  font: 300 clamp(5rem, 22vw, 22rem)/.86 var(--serif);
-  letter-spacing: .16em; padding-left: .16em; padding-bottom: .06em;
+  font: 300 clamp(2.4rem, 10vw, 12rem)/.95 var(--serif); text-transform: uppercase;
+  letter-spacing: .04em; padding-left: .04em; padding-bottom: .08em; white-space: nowrap;
 }
 .footer__giant .c { display: inline-block; }
 .footer__bottom {
@@ -907,7 +961,7 @@ em { font-style: italic; }
    ========================================================= */
 @media (max-width: 1180px) {
   .nav__links a { padding: 10px 10px; }
-  .brand__txt small { display: none; }
+  .brand__sub { display: none; }
 }
 
 @media (max-width: 960px) {
@@ -929,6 +983,9 @@ em { font-style: italic; }
   .services__aside { display: none; }
   .faq__head { position: static; }
   .results__grid { grid-template-columns: 1fr; }
+  .benefits__list { grid-template-columns: 1fr 1fr; }
+  .benefits__list li, .benefits__list li:nth-child(n+4) { grid-column: span 1; }
+  .benefits__list li:last-child { grid-column: 1 / -1; }
   .fees__cards { grid-template-columns: 1fr; }
   .mode { grid-template-columns: 44px 1fr; padding: 20px; }
   .mode p { grid-column: 2; }
@@ -936,7 +993,9 @@ em { font-style: italic; }
 
 @media (max-width: 640px) {
   body { font-size: 15px; }
-  .svc ul, .workers__list { grid-template-columns: 1fr; }
+  .svc ul, .workers__list, .benefits__list { grid-template-columns: 1fr; }
+  .benefits__list li { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .retainer__modes li { font-size: 1rem; }
   .form { grid-template-columns: 1fr; }
   .edu li { grid-template-columns: 1fr; gap: 2px; }
   .footer__cols { grid-template-columns: 1fr 1fr; }
@@ -978,6 +1037,33 @@ em { font-style: italic; }
 </head>
 <body class="is-loading">
 
+  <!-- Logotipo Estratégika: E dorada con balanza (vectorizado del logotipo original,
+       assets/img/logo-estrategika-original.jpg). Se reutiliza con <use href="#logo-e">. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-logo" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#EADBBC"/>
+        <stop offset=".45" stop-color="#C6A97A"/>
+        <stop offset=".75" stop-color="#E2CFAA"/>
+        <stop offset="1" stop-color="#977751"/>
+      </linearGradient>
+      <symbol id="logo-e" viewBox="0 0 100 100">
+        <g fill="url(#g-logo)">
+          <path d="M22 14H76L78.5 31H74.5Q70 21 57 21H40V79H60Q73 79 77 67H81L77.5 86H22V82.5H27V17.5H22Z"/>
+          <rect x="56.6" y="35" width="3.2" height="35" rx="1"/>
+          <circle cx="58.2" cy="32" r="3.2"/>
+          <path d="M51 70H66.4L68 74H49.4Z"/>
+          <path d="M37.5 56H51.5Q50.4 62.5 44.5 62.5Q38.6 62.5 37.5 56Z"/>
+          <path d="M65 56H79Q77.9 62.5 72 62.5Q66.1 62.5 65 56Z"/>
+        </g>
+        <g fill="none" stroke="url(#g-logo)" stroke-linecap="round">
+          <path d="M40 43.5Q58.2 38.5 76.5 43.5" stroke-width="2.6"/>
+          <path d="M44.5 44L38.5 56M44.5 44L50.5 56M72 44L66 56M72 44L78 56" stroke-width="1.1"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
   <a class="skip" href="#perfil">Saltar al contenido</a>
 
   <!-- ============ CARGA ============ -->
@@ -985,9 +1071,10 @@ em { font-style: italic; }
     <div class="loader__door loader__door--top"></div>
     <div class="loader__door loader__door--bottom"></div>
     <div class="loader__center">
+      <svg class="loader__logo"><use href="#logo-e"/></svg>
       <span class="loader__rule"></span>
-      <span class="loader__mark">GRO</span>
-      <span class="loader__sub">Prevención Laboral</span>
+      <span class="loader__mark">Estratégika</span>
+      <span class="loader__sub">Laboral</span>
       <span class="loader__rule loader__rule--b"></span>
     </div>
   </div>
@@ -1010,10 +1097,9 @@ em { font-style: italic; }
 
   <!-- ============ NAV ============ -->
   <header class="nav">
-    <a href="#top" class="brand" data-link data-label="Inicio" aria-label="GRO Prevención Laboral, inicio">
-      <!-- Sustituir por el logotipo oficial: <img src="assets/img/logo-gro.png" alt="GRO Prevención Laboral"> -->
-      <span class="brand__mark">GRO</span>
-      <span class="brand__txt">Prevención Laboral<small>Protección y Estrategia Empresarial</small></span>
+    <a href="#top" class="brand" data-link data-label="Inicio" aria-label="Estratégika Laboral, inicio">
+      <span class="brand__mark"><svg aria-hidden="true"><use href="#logo-e"/></svg></span>
+      <span class="brand__txt">Estratégika<small><b>Laboral</b><span class="brand__sub"> · Consultoría empresarial</span></small></span>
     </a>
     <nav class="nav__links" aria-label="Principal">
       <a href="#perfil" class="ulink" data-link>Perfil</a>
@@ -1051,7 +1137,7 @@ em { font-style: italic; }
             <span class="line"><span class="line__inner"><em class="gold" data-shine>estrategia</em></span></span>
             <span class="line"><span class="line__inner">empresarial.</span></span>
           </h1>
-          <p class="hero__lead" data-hero-fade>Asesoría y representación en derecho laboral. Prevenimos riesgos, resolvemos conflictos y le brindamos certeza jurídica en cada decisión que involucra a su equipo de trabajo.</p>
+          <p class="hero__lead" data-hero-fade>Consultoría en derecho laboral empresarial. Prevención de riesgos, cumplimiento normativo y solución estratégica de conflictos; también como su área laboral externa, sin ampliar su nómina.</p>
           <div class="hero__ctas" data-hero-fade>
             <a href="#contacto" class="btn btn--gold" data-link data-label="Contacto" data-magnetic><span class="btn__label">Agendar consulta</span><span class="btn__arrow">→</span></a>
             <a href="#empresas" class="btn btn--line" data-link data-label="Servicios" data-magnetic><span class="btn__label">Conocer servicios</span></a>
@@ -1101,14 +1187,14 @@ em { font-style: italic; }
               </g>
             </svg>
             <div class="niche__frame"></div>
-            <div class="niche__caption"><span>Iustitia</span><span>GRO</span></div>
+            <div class="niche__caption"><span>Iustitia</span><span>Estratégika</span></div>
           </div>
         </div>
       </div>
 
       <div class="hero__foot">
-        <span>Lic. Jazmín Guerrero · Cédula profesional 10392576</span>
-        <span class="hide-sm">Guadalajara · Aguascalientes · Colima · Nayarit · Guanajuato</span>
+        <span>Lic. Jazmín Guerrero · Cédula federal 10392576</span>
+        <span class="hide-sm">Estrategia · Prevención · Soluciones</span>
         <span class="scroll-cue">Desplácese <i></i></span>
       </div>
     </section>
@@ -1130,7 +1216,7 @@ em { font-style: italic; }
           <div class="portrait__art" data-speed="0.08"><span>JG</span></div>
         </div>
         <span class="portrait__offset" aria-hidden="true"></span>
-        <p class="portrait__cap">Lic. Jazmín Guerrero<br><small>Fundadora · GRO Prevención Laboral</small></p>
+        <p class="portrait__cap">Lic. Jazmín Guerrero<br><small>Fundadora · Estratégika Laboral</small></p>
       </div>
 
       <div class="profile__copy">
@@ -1140,6 +1226,7 @@ em { font-style: italic; }
 
         <div class="profile__text">
           <p data-reveal>A lo largo de mi carrera profesional elegí especializarme en derecho laboral y corporativo por la relevancia que esta disciplina representa tanto para la protección de los derechos de los trabajadores como para la adecuada operación y desarrollo de las empresas.</p>
+          <p data-reveal>Con experiencia como Gerente del Área Jurídico-Laboral en un corporativo legal, mi enfoque principal es la prevención de riesgos laborales, el cumplimiento normativo y la solución estratégica de conflictos laborales para empresas.</p>
           <p data-reveal>Considero que las relaciones laborales requieren asesoría jurídica especializada, no solo para atender controversias, sino principalmente para prevenir riesgos, anticipar posibles contingencias y brindar certeza jurídica a las organizaciones.</p>
           <p data-reveal>Mi propósito es brindar una atención profesional, cercana y orientada a soluciones, entendiendo la importancia y particularidad de cada asunto que se me confía.</p>
         </div>
@@ -1155,10 +1242,10 @@ em { font-style: italic; }
           </li>
           <li data-reveal>
             <span class="edu__y">2022 – 2024</span>
-            <span class="edu__t">Maestría en Derecho Corporativo y Laboral<small>Universidad del Valle de México · Titulación en proceso</small></span>
+            <span class="edu__t">Maestría en Derecho Laboral y Corporativo<small>Universidad del Valle de México · Campus Guadalajara · Titulación en proceso</small></span>
           </li>
           <li data-reveal>
-            <span class="edu__y">Cédula</span>
+            <span class="edu__y">Cédula federal</span>
             <span class="edu__t">10392576<small><a class="ulink" href="https://www.cedulaprofesional.sep.gob.mx/" target="_blank" rel="noopener">Verificar en el Registro Nacional de Profesionistas ↗</a></small></span>
           </li>
         </ul>
@@ -1185,60 +1272,87 @@ em { font-style: italic; }
             <span class="svc__n">I</span>
             <h3>Prevención y cumplimiento</h3>
             <ul>
-              <li>Auditoría laboral preventiva</li>
-              <li>Diagnóstico de riesgos laborales</li>
-              <li>Elaboración y revisión de contratos laborales</li>
-              <li>Reglamentos interiores de trabajo</li>
-              <li>Cumplimiento de obligaciones ante la STPS</li>
-              <li>Políticas internas y protocolos laborales</li>
+              <li>Auditoría laboral preventiva y diagnóstico de riesgos laborales</li>
+              <li>Elaboración y revisión de contratos individuales de trabajo</li>
+              <li>Actualización continua sobre las últimas reformas en materia laboral</li>
+              <li>Elaboración, actualización y depósito de reglamentos interiores de trabajo</li>
+              <li>Cumplimiento de obligaciones ante la Secretaría del Trabajo y Previsión Social (STPS)</li>
+              <li>Diseño y revisión de políticas internas y protocolos laborales</li>
+              <li>Asesoría legal personalizada, elaboración de finiquitos y ratificación de convenios laborales</li>
             </ul>
           </article>
           <article class="svc" data-spot>
             <span class="svc__n">II</span>
             <h3>Atención y manejo de conflictos</h3>
             <ul>
-              <li>Atención temprana de conflictos laborales</li>
-              <li>Estrategias para evitar demandas laborales</li>
+              <li>Atención temprana y gestión estratégica de conflictos laborales</li>
+              <li>Estrategias para prevenir demandas y reducir contingencias</li>
               <li>Negociaciones laborales individuales y colectivas</li>
-              <li>Atención de inspecciones laborales</li>
-              <li>Terminaciones laborales estratégicas</li>
+              <li>Atención y acompañamiento durante inspecciones laborales</li>
+              <li>Planeación y ejecución de terminaciones laborales</li>
             </ul>
           </article>
           <article class="svc" data-spot>
             <span class="svc__n">III</span>
             <h3>Representación legal</h3>
             <ul>
-              <li>Representación ante Tribunales Laborales</li>
-              <li>Atención de juicios laborales</li>
-              <li>Conciliaciones ante el Centro de Conciliación Laboral Federal y Local</li>
+              <li>Representación ante Tribunales Laborales y Juntas de Conciliación y Arbitraje</li>
+              <li>Atención y seguimiento de juicios en todas sus etapas</li>
+              <li>Conciliaciones ante los Centros de Conciliación Laboral locales y federales</li>
               <li>Seguimiento integral de procedimientos laborales</li>
+              <li>Revisión de poderes, actas constitutivas, protocolizaciones e instrumentos legales</li>
             </ul>
           </article>
           <article class="svc" data-spot>
             <span class="svc__n">IV</span>
             <h3>Capacitación empresarial</h3>
             <ul>
-              <li>Capacitación a Recursos Humanos y mandos medios</li>
+              <li>Capacitación dirigida a Recursos Humanos y mandos medios</li>
               <li>Talleres prácticos en materia laboral</li>
-              <li>Actualización en reformas y obligaciones laborales</li>
-              <li>Prevención de contingencias laborales</li>
+              <li>Actualización sobre reformas y obligaciones laborales</li>
+              <li>Formación para la prevención de contingencias laborales</li>
+              <li>Manuales de atención de desvinculaciones, inspecciones y contratación laboral</li>
             </ul>
           </article>
 
           <div class="retainer" data-reveal data-spot>
-            <p class="label">Iguala mensual</p>
-            <h3>Asesoría jurídico-laboral <em>continua.</em></h3>
-            <p>Esquemas de asesoría y consultoría diseñados de acuerdo con las necesidades, características y operación de cada empresa. El monto se determina considerando el número de trabajadores, el giro comercial, el volumen de consultas, los servicios requeridos y el nivel de acompañamiento solicitado.</p>
+            <p class="label">Área laboral externa</p>
+            <h3>Un departamento laboral, <em>sin ampliar su nómina.</em></h3>
+            <p>Fungimos como área laboral externa para empresas que no cuentan con un departamento jurídico interno o que requieren apoyo experto sin incrementar su estructura de nómina. También colaboramos con consultorías empresariales que buscan especializar su área interna en materia del trabajo.</p>
+            <ul class="retainer__modes" aria-label="Modalidades de atención">
+              <li>Consultoría externa mensual (iguala)</li>
+              <li>Servicios por proyecto</li>
+              <li>Atención remota con visitas programadas</li>
+              <li>Asesoría preventiva continua</li>
+            </ul>
+            <p class="retainer__note">El monto de la iguala se determina según el número de trabajadores, el giro, el volumen de consultas, los servicios requeridos y el nivel de acompañamiento.</p>
             <a href="#contacto" class="btn btn--line" data-link data-label="Contacto" data-magnetic><span class="btn__label">Solicitar propuesta</span><span class="btn__arrow">→</span></a>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ============ BENEFICIOS ============ -->
+    <section class="benefits sheet" id="beneficios" data-theme="light">
+      <div class="benefits__head">
+        <p class="label" data-label-reveal>§ III — Beneficios</p>
+        <h2 class="h2" data-split-lines>Lo que gana su <em>empresa.</em></h2>
+        <p class="benefits__intro" data-reveal>Para empresas y consultorías empresariales que buscan un respaldo laboral especializado, confiable y cercano.</p>
+      </div>
+      <ol class="benefits__list">
+        <li data-reveal><span class="benefit__n">01</span><h3>Menos riesgos</h3><p>Reducción de riesgos y contingencias laborales.</p></li>
+        <li data-reveal><span class="benefit__n">02</span><h3>Atención oportuna</h3><p>Prevención y atención a tiempo de conflictos y demandas.</p></li>
+        <li data-reveal><span class="benefit__n">03</span><h3>Costos optimizados</h3><p>Frente a lo que implica integrar un área jurídica interna.</p></li>
+        <li data-reveal><span class="benefit__n">04</span><h3>Respaldo estratégico</h3><p>Acompañamiento jurídico estratégico y especializado.</p></li>
+        <li data-reveal><span class="benefit__n">05</span><h3>Trato personal</h3><p>Atención personalizada, confidencial y orientada a las necesidades de su negocio.</p></li>
+      </ol>
+      <p class="benefits__motto" data-reveal><span>Estrategia</span><i>◆</i><em>Prevención</em><i>◆</i><span>Soluciones</span></p>
+    </section>
+
     <!-- ============ TRABAJADORES ============ -->
     <section class="workers sheet" id="trabajadores">
       <div class="workers__head">
-        <p class="label" data-label-reveal>§ III — Servicios para trabajadores</p>
+        <p class="label" data-label-reveal>§ IV — Servicios para trabajadores</p>
         <h2 class="h2" data-split-lines>Sus derechos, defendidos con el mismo <em>rigor.</em></h2>
       </div>
       <ol class="workers__list">
@@ -1258,19 +1372,21 @@ em { font-style: italic; }
     <!-- ============ SECTORES ============ -->
     <section class="sectors sheet" data-theme="light">
       <div class="sectors__col">
-        <p class="label" data-label-reveal>§ IV — Experiencia sectorial</p>
+        <p class="label" data-label-reveal>§ V — Experiencia sectorial</p>
         <h2 class="h2" data-split-lines>Conocimiento de su <em>industria.</em></h2>
+        <p class="sectors__intro" data-reveal>Asesoría laboral especializada a empresas cuyos sectores tienen exigencias laborales particulares.</p>
       </div>
       <div class="sectors__list">
-        <div class="sector" data-reveal><span class="sector__n">i.</span><h3>Restaurantes y sector gastronómico</h3></div>
-        <div class="sector" data-reveal><span class="sector__n">ii.</span><h3>Autotransporte y logística</h3></div>
-        <div class="sector" data-reveal><span class="sector__n">iii.</span><h3>Comercio, servicios y empresas corporativas</h3></div>
+        <div class="sector" data-reveal><span class="sector__n">i.</span><h3>Autotransporte federal de carga y logística</h3></div>
+        <div class="sector" data-reveal><span class="sector__n">ii.</span><h3>Industria de alimentos y sector restaurantero</h3></div>
+        <div class="sector" data-reveal><span class="sector__n">iii.</span><h3>Maquilas e industria manufacturera</h3></div>
+        <div class="sector" data-reveal><span class="sector__n">iv.</span><h3>PYMES, comercio y servicios</h3></div>
       </div>
     </section>
 
     <!-- ============ RESULTADOS ============ -->
     <section class="results sheet">
-      <p class="label" data-label-reveal>§ V — Trayectoria</p>
+      <p class="label" data-label-reveal>§ VI — Trayectoria</p>
       <p class="results__text" data-scrub-words>He intervenido exitosamente en la negociación y resolución de controversias laborales en etapas procesales avanzadas, tanto en el anterior sistema de justicia laboral como en el <em>nuevo modelo</em> de impartición de justicia.</p>
       <div class="results__grid">
         <div class="pillar" data-reveal data-spot>
@@ -1295,7 +1411,7 @@ em { font-style: italic; }
     <!-- ============ HONORARIOS ============ -->
     <section class="fees sheet" id="honorarios" data-theme="light">
       <div class="fees__head">
-        <p class="label" data-label-reveal>§ VI — Consulta y honorarios</p>
+        <p class="label" data-label-reveal>§ VII — Consulta y honorarios</p>
         <h2 class="h2" data-split-lines>Transparencia desde la <em>primera consulta.</em></h2>
         <p class="fees__intro" data-reveal>La primera consulta tiene como finalidad conocer los antecedentes del asunto, identificar sus necesidades jurídicas, analizar preliminarmente la situación y orientarle sobre las posibles alternativas de atención.</p>
       </div>
@@ -1341,7 +1457,7 @@ em { font-style: italic; }
     <!-- ============ FAQ ============ -->
     <section class="faq sheet" id="faq" data-theme="light">
       <div class="faq__head">
-        <p class="label" data-label-reveal>§ VII — Preguntas frecuentes</p>
+        <p class="label" data-label-reveal>§ VIII — Preguntas frecuentes</p>
         <h2 class="h2" data-split-lines>Resolvemos sus <em>dudas.</em></h2>
         <div class="tabs" role="tablist" data-reveal>
           <button role="tab" aria-selected="true" aria-controls="faq-emp" id="tab-emp" class="tab is-active">Empresas</button>
@@ -1377,7 +1493,7 @@ em { font-style: italic; }
 
     <!-- ============ CONTACTO ============ -->
     <section class="contact sheet" id="contacto">
-      <p class="label" data-label-reveal>§ VIII — Contacto</p>
+      <p class="label" data-label-reveal>§ IX — Contacto</p>
       <h2 class="contact__title" data-split-lines>Agende su <em class="gold" data-shine>consulta.</em></h2>
 
       <div class="contact__grid">
@@ -1388,8 +1504,13 @@ em { font-style: italic; }
           </div>
           <div class="info" data-reveal>
             <span class="label">Correo</span>
-            <!-- Pendiente: correo profesional (sugerencia; confirmar cuando la cuenta exista) -->
-            <button class="info__copy" data-copy="groprevencionlaboral@gmail.com">groprevencionlaboral@gmail.com <small>Copiar</small></button>
+            <!-- Pendiente: correo de Estratégika. Cuando exista, usar:
+                 <button class="info__copy" data-copy="correo@dominio">correo@dominio <small>Copiar</small></button> -->
+            <span>Próximamente. Mientras tanto, escríbanos por WhatsApp.</span>
+          </div>
+          <div class="info" data-reveal>
+            <span class="label">Despacho</span>
+            <span>Zapopan, Jalisco · Atención presencial y en línea</span>
           </div>
           <div class="info" data-reveal>
             <span class="label">Horario de atención</span>
@@ -1446,7 +1567,7 @@ em { font-style: italic; }
   <footer class="footer sheet">
     <div class="footer__top">
       <div>
-        <p class="footer__claim">Prevención laboral.<br><em>Protección y estrategia empresarial.</em></p>
+        <p class="footer__claim">Estratégika Laboral.<br><em>Estrategia, prevención y soluciones.</em></p>
       </div>
       <div class="footer__cols">
         <div>
@@ -1454,6 +1575,7 @@ em { font-style: italic; }
           <a href="#perfil" class="ulink" data-link>Perfil</a>
           <a href="#empresas" class="ulink" data-link data-label="Empresas">Empresas</a>
           <a href="#trabajadores" class="ulink" data-link data-label="Trabajadores">Trabajadores</a>
+          <a href="#beneficios" class="ulink" data-link data-label="Beneficios">Beneficios</a>
           <a href="#honorarios" class="ulink" data-link data-label="Honorarios">Honorarios</a>
         </div>
         <div>
@@ -1463,16 +1585,16 @@ em { font-style: italic; }
           <span>Lun – Vie · 9:00 a 18:00</span>
         </div>
         <div>
-          <span class="label">Guadalajara</span>
+          <span class="label">Zapopan, Jalisco</span>
           <span class="footer__clock" data-clock>--:--</span>
           <button class="totop" data-totop data-magnetic aria-label="Volver arriba">↑</button>
         </div>
       </div>
     </div>
-    <div class="footer__giant" aria-hidden="true"><span class="gold" data-giant>GRO</span></div>
+    <div class="footer__giant" aria-hidden="true"><span class="gold" data-giant>Estratégika</span></div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> GRO Prevención Laboral</span>
-      <span>Lic. Jazmín Guerrero · Cédula profesional 10392576</span>
+      <span>© <span data-year>2026</span> Estratégika Laboral · Consultoría empresarial</span>
+      <span>Lic. Jazmín Guerrero · Cédula federal 10392576</span>
       <a href="#" class="ulink" data-pending>Aviso de privacidad</a>
     </div>
   </footer>
@@ -1482,7 +1604,7 @@ em { font-style: italic; }
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script>
 /* =========================================================
-   GRO Prevención Laboral — Sistema de movimiento
+   Estratégika Laboral — Sistema de movimiento
    Ver SISTEMA-DE-MOVIMIENTO.md
    ========================================================= */
 (() => {
@@ -1887,7 +2009,7 @@ em { font-style: italic; }
 
     // La presentación completa solo la primera vez por sesión; después, apertura breve
     let seen = false;
-    try { seen = sessionStorage.getItem('gro-intro') === '1'; sessionStorage.setItem('gro-intro', '1'); } catch (e) { /* modo privado */ }
+    try { seen = sessionStorage.getItem('est-intro') === '1'; sessionStorage.setItem('est-intro', '1'); } catch (e) { /* modo privado */ }
 
     // El desplazamiento se libera en cuanto se abren las puertas, sin esperar a que
     // termine toda la coreografía del inicio
@@ -1900,8 +2022,9 @@ em { font-style: italic; }
         .add(finish, 1);
       return;
     }
-    tl.to('.loader__rule', { scaleX: 1, duration: 1, ease: EASE.inOut, stagger: 0.1 }, 0)
-      .fromTo('.loader__mark', { opacity: 0, letterSpacing: '.8em', paddingLeft: '.8em', filter: 'blur(8px)' }, { opacity: 1, letterSpacing: '.32em', paddingLeft: '.32em', filter: 'blur(0px)', duration: 1.5, ease: EASE.out }, 0.15)
+    tl.fromTo('.loader__logo', { opacity: 0, scale: 0.86, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 1.4, ease: EASE.out }, 0)
+      .to('.loader__rule', { scaleX: 1, duration: 1, ease: EASE.inOut, stagger: 0.1 }, 0.1)
+      .fromTo('.loader__mark', { opacity: 0, letterSpacing: '.5em', paddingLeft: '.5em', filter: 'blur(8px)' }, { opacity: 1, letterSpacing: '.2em', paddingLeft: '.2em', filter: 'blur(0px)', duration: 1.5, ease: EASE.out }, 0.2)
       .fromTo('.loader__mark', { backgroundPosition: '100% 0%' }, { backgroundPosition: '0% 0%', duration: 1.6, ease: 'power2.inOut' }, 0.25)
       .from('.loader__sub', { opacity: 0, y: 10, duration: 1 }, 0.55)
       .to('.loader__center', { opacity: 0, filter: 'blur(6px)', duration: 0.5, ease: 'power2.in' }, 1.45)
